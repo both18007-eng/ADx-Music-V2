@@ -1,68 +1,72 @@
 🎵 ADx Music V2
 
-<p align="center">
-  <b>A simple, beautiful and free Android music player.</b>
-  <br/>
-  Built with passion by <b>why.ad7rsh</b>
+Your Music. Your Experience.
+
+ADx Music is a free Android music player built with a clean, modern interface inspired by Google's Pixel design language and Material You.
+
+Enjoy your local music collection with a simple, smooth and ad-free listening experience.
+
+<p align="center">"⬇️ DOWNLOAD ADx MUSIC V2" (https://github.com/both18007-eng/ADx-Music-V2/releases/tag/v2.0.0)
+
 </p>---
 
-✨ About
+✨ Features
 
-ADx Music V2 is a free and open-source Android music player designed to deliver a clean, smooth and enjoyable music experience.
-
-Inspired by Google's Pixel design language and Material You, ADx Music focuses on simplicity, beautiful visuals and a distraction-free listening experience.
-
-🚀 Features
-
-- 🎧 Clean and modern music player interface
-- 🎨 Pixel-inspired Material You design
-- 🎵 Listen to your music collection
-- 📱 Android-friendly user experience
-- 🆓 Free to use
-- 🚫 Ad-free listening experience
-- ⚡ Lightweight and simple design
+- 🎨 Modern UI — Clean, minimal and Pixel-inspired design.
+- 🎵 Local Music Playback — Listen to music stored on your device.
+- 🚫 Ad-Free Experience — Enjoy music without advertisements.
+- 📱 Android Support — Designed for Android devices.
+- 💫 Simple Experience — Focus on your music without unnecessary clutter.
 
 📥 Download
 
-Get the latest APK from the link below:
+Get the latest version of ADx Music V2:
 
-"⬇️ Download ADx Music V2 (MEGA)" (https://mega.nz/file/1uQilBJK#cfZJgIHBscUrXbajAY2p-dDqB378PfbLer5Gt9fMBGg)
-
-«Download and install the APK manually on your Android device. You may need to allow installation from unknown sources.»
-
-🛠️ Project Information
-
-Detail| Information
+Information| Details
 App Name| ADx Music
-Version| V2
+Version| 2.0.0
 Platform| Android
-License| Open Source
+Price| Free
+Ads| Ad-Free
 Developer| why.ad7rsh
-Repository| ADx-Music-V2
 
-📸 Screenshots
+"Download ADx Music V2 — v2.0.0" (https://github.com/both18007-eng/ADx-Music-V2/releases/tag/v2.0.0)
 
-Screenshots coming soon!
+📲 Installation
 
-💙 Support the Project
+1. Download the APK from the Releases page.
+2. Open the downloaded APK file.
+3. Allow installation from unknown sources if Android asks.
+4. Install the application.
+5. Open ADx Music and enjoy!
 
-If you like ADx Music, consider:
+🖼️ Screenshots
 
-- ⭐ Starring this repository
-- 🔄 Sharing it with your friends
-- 🐛 Reporting bugs and issues
-- 💡 Suggesting new features
+Screenshots coming soon.
+
+🔒 Privacy
+
+ADx Music is designed to provide a straightforward music-listening experience. Check the app's permissions and privacy documentation for details about its data handling.
 
 👨‍💻 Developer
 
-Created by why.ad7rsh
+why.ad7rsh
 
-GitHub: "@both18007-eng" (https://github.com/both18007-eng)
+- GitHub: "@both18007-eng" (https://github.com/both18007-eng)
+- Project: "ADx Music V2" (https://github.com/both18007-eng/ADx-Music-V2)
+
+📄 License
+
+Proprietary — All Rights Reserved.
+
+The source code, branding, design and associated assets are protected by copyright. No permission is granted to copy, modify, redistribute, rebrand or commercially exploit this project without written authorization from the copyright owner.
+
+See the "LICENSE" (LICENSE) file for details.
 
 ---
 
-<p align="center">
-  Made with ❤️ for music lovers.
-  <br/>
-  <b>ADx Music V2 — Your Music, Your Experience.</b>
+<p align="center">ADx Music V2
+
+Made with ❤️ by why.ad7rsh
+
 </p>
