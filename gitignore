@@ -1,0 +1,36 @@
+Gradle
+
+.gradle/
+build/
+**/build/
+
+Android
+
+local.properties
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+Android Studio
+
+.idea/
+.idea/**/*
+!.idea/codeStyles/
+*.log
+
+APK / AAB
+
+*.apk
+*.aab
+
+Signing keys
+
+*.jks
+*.keystore
+keystore.properties
+
+OS files
+
+.DS_Store
+Thumbs.db
